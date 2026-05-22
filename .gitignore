@@ -1,0 +1,17 @@
+# Build artifacts
+constraint_checker
+*.o
+*.ptx
+*.so
+*.a
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
